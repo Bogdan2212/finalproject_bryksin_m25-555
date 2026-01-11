@@ -1,0 +1,32 @@
+[tool.poetry]
+name = "finalproject-bryksin-m25-555"
+version = "0.1.0"
+description = "Платформа для отслеживания и симуляции торговли валютами"
+authors = ["bogdan <bogdan.bryksin@gmail.ru>"]
+readme = "README.md"
+packages = [{include = "valutatrade_hub", from = "src"}]
+
+[tool.poetry.dependencies]
+python = ">=3.8"
+prettytable = "^3.10.0"
+requests = "^2.32.0"
+
+[tool.poetry.group.dev.dependencies]
+ruff = "^0.4.2"
+
+[tool.poetry.scripts]
+valutatrade = "valutatrade_hub.main:main"
+
+[tool.ruff]
+line-length = 88
+
+[tool.ruff.lint]
+select = ["E", "F", "I"]
+ignore = []
+
+[tool.ruff.lint.per-file-ignores]
+"__init__.py" = ["F401"]
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"

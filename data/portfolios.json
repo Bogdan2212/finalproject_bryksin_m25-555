@@ -1,0 +1,39 @@
+{
+  "portfolios": [
+    {
+      "user_id": 1,
+      "wallets": {
+        "BTC": {
+          "currency_code": "BTC",
+          "balance": 0.05
+        }
+      }
+    },
+    {
+      "user_id": 2,
+      "wallets": {
+        "BTC": {
+          "currency_code": "BTC",
+          "balance": 0.02
+        },
+        "ETH": {
+          "currency_code": "ETH",
+          "balance": 0.5
+        }
+      }
+    },
+    {
+      "user_id": 3,
+      "wallets": {
+        "BTC": {
+          "currency_code": "BTC",
+          "balance": 0.01
+        },
+        "ETH": {
+          "currency_code": "ETH",
+          "balance": 0.5
+        }
+      }
+    }
+  ]
+}

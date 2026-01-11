@@ -1,0 +1,25 @@
+{
+  "users": [
+    {
+      "user_id": 1,
+      "username": "alice",
+      "hashed_password": "b66de72d146258f5d1f598f1cae0641d1c5e3cba9bb35550be6fa98bd86151a8",
+      "salt": "03ed7349a3f8693c",
+      "registration_date": "2025-11-21T02:59:46.253004"
+    },
+    {
+      "user_id": 2,
+      "username": "trader_demo",
+      "hashed_password": "ce7fa4d152e4a88d0a055a3bb786d730f91207413defa82935e1bbd07b98bfc9",
+      "salt": "c045eb11cb65183f",
+      "registration_date": "2025-11-21T03:54:41.365183"
+    },
+    {
+      "user_id": 3,
+      "username": "demo_user",
+      "hashed_password": "b3cf7be80fca10312d847eb66ac4b942b04d1b53e0e3172fabf66571207c6cea",
+      "salt": "b264550076194776",
+      "registration_date": "2025-11-21T17:07:07.620722"
+    }
+  ]
+}
